@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Ilustracja drogowskazu turystycznego">
+  <rect width="1200" height="600" fill="#ffffff"/>
+
+  <path d="M220 520 H980" stroke="#e5e7eb" stroke-width="10" stroke-linecap="round"/>
+  <path d="M600 520 V140" stroke="#6b7280" stroke-width="16" stroke-linecap="round"/>
+
+  <path d="M350 190 H720 L780 230 L720 270 H350 Z" fill="#f3f4f6" stroke="#9ca3af" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M420 300 H850 L910 340 L850 380 H420 Z" fill="#f3f4f6" stroke="#9ca3af" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M290 410 H650 L710 450 L650 490 H290 Z" fill="#f3f4f6" stroke="#9ca3af" stroke-width="10" stroke-linejoin="round"/>
+
+  <path d="M420 230 H650" stroke="#6b7280" stroke-width="10" stroke-linecap="round"/>
+  <path d="M500 340 H780" stroke="#6b7280" stroke-width="10" stroke-linecap="round"/>
+  <path d="M360 450 H560" stroke="#6b7280" stroke-width="10" stroke-linecap="round"/>
+</svg>

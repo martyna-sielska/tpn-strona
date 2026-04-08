@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Ilustracja tabliczki z zasadami">
+  <rect width="1200" height="600" fill="#ffffff"/>
+
+  <rect x="250" y="120" width="700" height="360" rx="26" fill="#f3f4f6" stroke="#9ca3af" stroke-width="12"/>
+  <path d="M250 200 H950" stroke="#e5e7eb" stroke-width="8"/>
+
+  <circle cx="330" cy="170" r="16" fill="#ffffff" stroke="#6b7280" stroke-width="8"/>
+  <path d="M380 170 H900" stroke="#6b7280" stroke-width="10" stroke-linecap="round"/>
+
+  <circle cx="330" cy="260" r="16" fill="#ffffff" stroke="#6b7280" stroke-width="8"/>
+  <path d="M380 260 H860" stroke="#6b7280" stroke-width="10" stroke-linecap="round"/>
+
+  <circle cx="330" cy="350" r="16" fill="#ffffff" stroke="#6b7280" stroke-width="8"/>
+  <path d="M380 350 H820" stroke="#6b7280" stroke-width="10" stroke-linecap="round"/>
+
+  <path d="M600 480 V540" stroke="#6b7280" stroke-width="16" stroke-linecap="round"/>
+  <path d="M520 540 H680" stroke="#6b7280" stroke-width="16" stroke-linecap="round"/>
+</svg>

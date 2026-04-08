@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Ilustracja górskiego krajobrazu">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3f4f6"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#sky)"/>
+  <path d="M0 420 C 140 360, 260 380, 360 340 C 470 295, 560 250, 640 270 C 740 295, 820 230, 910 245 C 1020 262, 1100 320, 1200 290 L 1200 600 L 0 600 Z" fill="#e5e7eb"/>
+  <path d="M120 460 L 330 260 L 430 360 L 520 210 L 700 420 L 860 300 L 1080 480" fill="none" stroke="#6b7280" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M330 260 L 360 310" fill="none" stroke="#9ca3af" stroke-width="8" stroke-linecap="round"/>
+  <path d="M520 210 L 560 280" fill="none" stroke="#9ca3af" stroke-width="8" stroke-linecap="round"/>
+  <path d="M860 300 L 900 360" fill="none" stroke="#9ca3af" stroke-width="8" stroke-linecap="round"/>
+  <path d="M0 515 C 160 540, 260 520, 380 545 C 520 575, 660 520, 820 545 C 980 572, 1100 552, 1200 560" fill="none" stroke="#cbd5e1" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="980" cy="120" r="44" fill="#e5e7eb" stroke="#9ca3af" stroke-width="8"/>
+</svg>

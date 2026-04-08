@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Ilustracja mapy i szlaków">
+  <rect width="1200" height="600" fill="#ffffff"/>
+  <path d="M120 120 H1080" stroke="#e5e7eb" stroke-width="6"/>
+  <path d="M120 220 H1080" stroke="#e5e7eb" stroke-width="6"/>
+  <path d="M120 320 H1080" stroke="#e5e7eb" stroke-width="6"/>
+  <path d="M120 420 H1080" stroke="#e5e7eb" stroke-width="6"/>
+
+  <path d="M180 450 C 260 380, 320 390, 420 340 C 520 290, 600 310, 700 250 C 820 180, 910 210, 1020 150" fill="none" stroke="#6b7280" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="180" cy="450" r="16" fill="#ffffff" stroke="#6b7280" stroke-width="8"/>
+  <circle cx="1020" cy="150" r="16" fill="#ffffff" stroke="#6b7280" stroke-width="8"/>
+
+  <path d="M620 420 C 620 360, 680 330, 740 360 C 800 390, 800 470, 740 510 C 690 545, 620 500, 620 420 Z" fill="#f3f4f6" stroke="#9ca3af" stroke-width="10"/>
+  <circle cx="710" cy="420" r="18" fill="#ffffff" stroke="#6b7280" stroke-width="8"/>
+  <path d="M710 438 L 710 510" stroke="#6b7280" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Ilustracja plecaka i wyposażenia">
+  <rect width="1200" height="600" fill="#ffffff"/>
+
+  <path d="M520 190 C 520 150, 560 120, 600 120 C 640 120, 680 150, 680 190" fill="none" stroke="#6b7280" stroke-width="14" stroke-linecap="round"/>
+
+  <rect x="420" y="190" width="360" height="340" rx="60" fill="#f3f4f6" stroke="#9ca3af" stroke-width="12"/>
+  <rect x="470" y="255" width="260" height="90" rx="28" fill="#ffffff" stroke="#9ca3af" stroke-width="10"/>
+  <path d="M480 400 H720" stroke="#6b7280" stroke-width="12" stroke-linecap="round"/>
+  <path d="M480 440 H680" stroke="#cbd5e1" stroke-width="10" stroke-linecap="round"/>
+
+  <path d="M410 300 C 360 330, 340 380, 350 450" fill="none" stroke="#6b7280" stroke-width="12" stroke-linecap="round"/>
+  <path d="M790 300 C 840 330, 860 380, 850 450" fill="none" stroke="#6b7280" stroke-width="12" stroke-linecap="round"/>
+
+  <circle cx="260" cy="470" r="46" fill="#ffffff" stroke="#9ca3af" stroke-width="12"/>
+  <path d="M260 452 V490" stroke="#6b7280" stroke-width="12" stroke-linecap="round"/>
+  <path d="M242 470 H278" stroke="#6b7280" stroke-width="12" stroke-linecap="round"/>
+
+  <path d="M930 420 L 1010 500" stroke="#6b7280" stroke-width="14" stroke-linecap="round"/>
+  <path d="M1010 420 L 930 500" stroke="#6b7280" stroke-width="14" stroke-linecap="round"/>
+  <rect x="900" y="390" width="140" height="140" rx="24" fill="#ffffff" stroke="#9ca3af" stroke-width="12"/>
+</svg>

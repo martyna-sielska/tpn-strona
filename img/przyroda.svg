@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Ilustracja stawu i roślinności">
+  <rect width="1200" height="600" fill="#ffffff"/>
+  <path d="M100 430 C 260 520, 420 560, 600 560 C 780 560, 940 520, 1100 430" fill="none" stroke="#e5e7eb" stroke-width="18" stroke-linecap="round"/>
+
+  <path d="M260 420 C 320 340, 400 310, 480 330 C 560 350, 640 320, 720 280 C 820 230, 920 260, 980 340" fill="none" stroke="#9ca3af" stroke-width="12" stroke-linecap="round"/>
+
+  <path d="M220 470 C 320 440, 420 430, 520 440 C 650 455, 760 445, 900 470" fill="none" stroke="#6b7280" stroke-width="14" stroke-linecap="round"/>
+  <path d="M240 510 C 360 485, 460 480, 580 490 C 710 502, 820 495, 960 515" fill="none" stroke="#cbd5e1" stroke-width="12" stroke-linecap="round"/>
+
+  <path d="M160 520 C 160 450, 190 390, 240 350" fill="none" stroke="#6b7280" stroke-width="12" stroke-linecap="round"/>
+  <path d="M240 350 C 200 352, 170 335, 150 305" fill="none" stroke="#9ca3af" stroke-width="10" stroke-linecap="round"/>
+  <path d="M240 350 C 280 335, 315 350, 345 375" fill="none" stroke="#9ca3af" stroke-width="10" stroke-linecap="round"/>
+
+  <path d="M1040 520 C 1040 450, 1010 390, 960 350" fill="none" stroke="#6b7280" stroke-width="12" stroke-linecap="round"/>
+  <path d="M960 350 C 1000 352, 1030 335, 1050 305" fill="none" stroke="#9ca3af" stroke-width="10" stroke-linecap="round"/>
+  <path d="M960 350 C 920 335, 885 350, 855 375" fill="none" stroke="#9ca3af" stroke-width="10" stroke-linecap="round"/>
+</svg>
